@@ -29,6 +29,8 @@
 
 ## 阅卷快速复现（约 3 分钟）
 
+> **环境要求**：Python **3.10+**（使用 PEP 604 union 与 PEP 585 builtin generics 语法）。依赖锁定见 [.claude/skills/enterprise-qa/requirements.txt](.claude/skills/enterprise-qa/requirements.txt) 与 [.claude/skills/enterprise-qa/pyproject.toml](.claude/skills/enterprise-qa/pyproject.toml)。
+
 在**本目录**（含 `scripts`、`enterprise-qa-data` 的仓库根）执行：
 
 ```powershell

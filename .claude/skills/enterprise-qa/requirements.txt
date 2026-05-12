@@ -1,3 +1,4 @@
+# Requires Python >= 3.10 (uses PEP 604 union syntax and PEP 585 builtin generics)
 PyYAML>=6.0
 rank-bm25>=0.2.2
 pytest>=8.0
