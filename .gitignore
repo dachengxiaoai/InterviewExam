@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Skill local runtime artifacts
+*.jsonl
+.claude/skills/enterprise-qa/config.yaml
+
+# Packaging staging dirs from scripts/package-submission.ps1
+dist/staging-*
+
+# Superseded submission zips (kept locally for diff, not pushed)
+dist/enterprise-qa-submit-20260511-1903.zip
+dist/enterprise-qa-submit-20260511-2000.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

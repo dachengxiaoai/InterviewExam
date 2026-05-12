@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Location \"c:\\\\Users\\\\YinMeiquan\\\\OneDrive\\\\FInterview-exam\\(56\\)\\\\interview-exam\" -ErrorAction SilentlyContinue; Set-Location \"c:\\\\Users\\\\YinMeiquan\\\\OneDrive\\\\文档\\\\测试题\\\\interview-exam\\(56\\)\\\\interview-exam\"; Write-Host \"===E1 李四邮箱===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"李四的邮箱是什么？\"; Write-Host \"===E2 产品部人数===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"产品部有多少人？\"; Write-Host \"===E3 钱七晋升===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"钱七符合晋升条件吗？\"; Write-Host \"===E4 差旅费===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"差旅费报销标准是什么？\")",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\YinMeiquan\\\\OneDrive\\\\文档\\\\测试题\\\\interview-exam\\(56\\)\\\\interview-exam\"; Write-Host \"===E5 全员大会===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"3 月全员大会说了什么？\"; Write-Host \"===E6 张三2025绩效===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"张三 2025 年绩效如何？\"; Write-Host \"===E7 在研项目===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"有哪些在研项目？\"; Write-Host \"===E8 张三上月迟到===\"; powershell -ExecutionPolicy Bypass -File scripts/run-enterprise-qa.ps1 \"张三上个月迟到几次？\")"
+    ]
+  }
+}
